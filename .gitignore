@@ -1,0 +1,4 @@
+data/raw/*
+.kaggle/
+__pycache__/
+.env
